@@ -1,0 +1,140 @@
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172721;
+  background: #f4f6f3;
+  font-synthesis: none;
+  --verde: #155944;
+  --lima: #c8f56c;
+  --borda: #d8dfd9;
+  --muted: #52655d;
+  --display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+h1, h2, h3, p { margin: 0; }
+a { color: var(--verde); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #247d61; outline-offset: 3px; }
+.container { width: min(1232px, 92%); margin-inline: auto; }
+.masthead { background: #102820; color: white; border-bottom: 1px solid #ffffff28; }
+.mast-inner, .temporada, .marca, .section-top, .legenda, .legenda span, footer .container { display: flex; align-items: center; }
+.mast-inner { height: 64px; justify-content: space-between; }
+.marca { gap: 11px; font: 800 1.48rem/1 var(--display); letter-spacing: .025em; }
+.marca-icon { position: relative; width: 29px; height: 26px; display: inline-block; transform: skewX(-14deg); overflow: hidden; }
+.marca-icon::before, .marca-icon::after, .marca-icon b { content: ''; position: absolute; background: var(--lima); width: 7px; bottom: 0; }
+.marca-icon::before { height: 14px; left: 1px; }
+.marca-icon b { height: 20px; left: 11px; }
+.marca-icon::after { height: 26px; left: 21px; }
+.temporada { gap: 12px; font-size: .875rem; }
+.temporada b { font-size: .75rem; letter-spacing: .09em; color: var(--lima); border: 1px solid #859a78; padding: 3px 8px; border-radius: 3px; }
+.temporada-label { color: #c3d1c9; }
+.hero { position: relative; isolation: isolate; color: white; background-color: #18382c; border-bottom: 4px solid var(--lima); overflow: hidden; }
+.hero::before, .hero::after { content: ''; position: absolute; inset: 0; z-index: -1; }
+.hero::before { background: url('/imagens/estadio.jpg') center 52% / cover; filter: saturate(.66); }
+.hero::after { background: linear-gradient(91deg, #0a251dfc 4%,#0a251de8 31%,#0a251d9c 56%,#0a251d22 92%), linear-gradient(0deg,#08281d66,transparent 66%); }
+.hero-inner { padding-block: 43px 44px; }
+.rodada { display: flex; gap: 9px; align-items: center; color: var(--lima); font-size: .79rem; font-weight: 700; letter-spacing: .15em; }
+.rodada i { width: 27px; height: 3px; background: currentColor; transform: skewX(-24deg); }
+h1 { margin: 12px 0 13px; font: 800 clamp(3rem, 6vw, 5.3rem)/.98 var(--display); letter-spacing: -.022em; text-transform: uppercase; }
+h1 em { display: block; font: inherit; color: var(--lima); }
+.hero p { font-size: 1.04rem; color: #ebf2ee; }
+.layout { display: grid; grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr); gap: clamp(22px, 3vw, 48px); padding-block: 32px 46px; }
+.section-top { justify-content: space-between; gap: 8px; min-height: 36px; }
+h2, h3 { font-family: var(--display); font-weight: 700; }
+h2 { font-size: clamp(1.65rem, 2.35vw, 2.15rem); line-height: 1.12; letter-spacing: -.015em; }
+.subtitulo { color: var(--muted); font-size: .9rem; margin: 6px 0 17px; }
+.contador { border: 1px solid #c5dacf; background: #e6f0e9; color: #275b43; border-radius: 20px; padding: 4px 10px; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.jogo, .painel { border: 1px solid var(--borda); background: white; border-radius: 10px; overflow: hidden; }
+.jogo + .jogo { margin-top: 13px; }
+.jogo-topo { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); margin: 0 19px; padding: 12px 0 9px; border-bottom: 1px solid #edf0ed; font-size: .8rem; }
+.jogo-topo span:first-child { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.pin { width: 10px; height: 10px; transform: rotate(-45deg); border: 1.7px solid currentColor; border-radius: 50% 50% 50% 0; display: inline-block; }
+.confronto { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 11px 12px 13px; }
+.clube { display: grid; justify-items: center; gap: 3px; min-width: 0; }
+.escudo { width: 44px; height: 44px; object-fit: contain; }
+.clube strong { font: 700 1.14rem/1.15 var(--display); }
+.placar { display: flex; align-items: center; gap: 10px; font-weight: 600; color: #78877e; }
+input { color: #142e22; background: #f6f8f5; border: 1px solid #b9c7be; text-align: center; border-radius: 6px; }
+input:focus { background: #fff; }
+input::placeholder { color: #718277; opacity: 1; }
+.gols { width: 47px; height: 46px; font: 700 1.65rem var(--display); }
+.cartoes { border-top: 1px solid #e4e9e3; }
+summary { cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+.cartoes summary { min-height: 37px; display: flex; align-items: center; gap: 9px; padding: 7px 19px; color: #476052; font-size: .875rem; font-weight: 600; background: #fafbf9; }
+.cartoes summary:hover { background: #eef4ec; }
+.cartoes summary:focus-visible { outline-offset: -3px; }
+.icone-cartoes { width: 16px; height: 14px; position: relative; }
+.icone-cartoes::before, .icone-cartoes::after, .mini { content: ''; border-radius: 1.5px; display: inline-block; width: 8px; height: 12px; }
+.icone-cartoes::before, .icone-cartoes::after { position: absolute; }
+.icone-cartoes::before { top: 1px; left: 6px; background: #d35148; transform: rotate(10deg); }
+.icone-cartoes::after { background: #edbe45; transform: rotate(-9deg); border: 1px solid white; }
+.chevron { margin-left: auto; width: 7px; height: 7px; border-right: 1.6px solid; border-bottom: 1.6px solid; transform: rotate(45deg) translateY(-2px); }
+[open] .chevron { transform: rotate(225deg); }
+.cartoes-grid { padding: 12px 19px 15px; display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: center; justify-items: center; gap: 8px; font-size: .875rem; }
+.linha-cartoes { display: contents; }
+.linha-cartoes span { justify-self: start; display: flex; align-items: center; gap: 7px; }
+.mini.amarelos { background: #e2b22c; }
+.mini.vermelhos { background: #c0463d; }
+.cartao-input { width: 48px; height: 32px; }
+.limpar { border: 1px solid #cbd5ce; border-radius: 5px; cursor: pointer; background: white; padding: 5px 10px; color: var(--verde); font-weight: 600; font-size: .875rem; }
+.limpar:disabled { cursor: default; color: #647369; background: #f4f6f3; }
+.limpar span { font-size: 1.1rem; }
+.tabela-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: center; font-variant-numeric: tabular-nums; font-size: .91rem; }
+thead { background: #193b30; color: #f2f7f2; }
+thead th { font-size: .76rem; text-transform: uppercase; letter-spacing: .035em; padding: 13px 3px; }
+th:nth-child(2) { text-align: left; }
+tbody th, tbody td { padding: 16px 3px; border-bottom: 1px solid #e6eae6; }
+.pos { font-family: var(--display); font-weight: 700; font-size: 1.3rem; }
+.fora .pos { box-shadow: inset 4px 0 #36926d; color: #1e6549; }
+.zona .pos { box-shadow: inset 4px 0 #d3554c; color: #aa3c35; }
+.zona { background: #fff7f5; }
+.indefinido { background: #fff8e3; }
+.nome-time { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+.nome-time .escudo { width: 28px; height: 28px; }
+.pts { font-weight: 700; font-size: 1.04rem; }
+.legenda { gap: 17px; flex-wrap: wrap; padding: 13px 16px; font-size: .8rem; color: var(--muted); }
+.legenda span { gap: 6px; }
+.legenda i { width: 8px; height: 8px; border-radius: 2px; background: #36926d; }
+.legenda span + span i { background: #d3554c; }
+.regras { padding: 18px 20px; margin-top: 18px; background: #eaf0e8; border: 1px solid #d6e1d4; border-radius: 9px; }
+h3 { font-size: 1.32rem; display: flex; align-items: center; gap: 9px; }
+.info { font: 700 .75rem/15px Georgia, serif; border: 1.5px solid; width: 17px; height: 17px; border-radius: 50%; text-align: center; }
+.nota, .aviso { font-size: .9rem; line-height: 1.55; color: var(--muted); }
+.regras table { margin: 12px 0; text-align: left; font-size: .9rem; }
+.regras thead { background: transparent; color: var(--muted); }
+.regras th, .regras td { padding: 6px 4px; border-bottom: 1px solid #d1dcd0; }
+.regras th:first-child { width: 4rem; color: var(--verde); }
+.regras a { font-size: .85rem; font-weight: 700; }
+.nota { margin: 15px 2px 0; }
+.aviso { padding: 8px 16px; background: #fff5d6; color: #634e16; }
+footer { border-top: 1px solid var(--borda); color: var(--muted); }
+footer .container { padding: 19px 0; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: .85rem; }
+.sr-only { position: absolute; clip-path: inset(50%); overflow: hidden; width: 1px; height: 1px; }
+@media (max-width: 840px) {
+  .layout { grid-template-columns: 1fr; gap: 28px; }
+  .hero-inner { padding-block: 34px; }
+  .jogo-topo { padding-block: 9px; }
+  .confronto { padding-block: 10px; }
+}
+@media (max-width: 520px) {
+  .container { width: 92%; }
+  .mast-inner { height: 54px; }
+  .temporada-label { display: none; }
+  .temporada { gap: 7px; }
+  .hero::after { background: linear-gradient(90deg,#0a251df5,#0a251d99 85%); }
+  .hero-inner { padding-block: 28px; }
+  .hero p { max-width: 295px; font-size: 1rem; }
+  .layout { padding-block: 22px 30px; }
+  .nome-time { gap: 3px; font-size: .8rem; }
+  .nome-time .escudo { width: 21px; height: 21px; }
+  table { font-size: .82rem; }
+  thead th { padding-inline: 2px; font-size: .7rem; }
+  tbody th, tbody td { padding: 13px 2px; }
+  .pos { font-size: 1.1rem; padding-left: 6px; }
+  .pts { font-size: .94rem; }
+  .legenda { gap: 10px; padding-inline: 10px; }
+  .gols { width: 41px; height: 42px; }
+  .cartoes-grid { padding-inline: 12px; }
+}

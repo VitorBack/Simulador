@@ -1,0 +1,18 @@
+[
+  {
+    "nome": "Mirassol", "id": "mirassol", "pontos": 44, "jogos": 37, "vitorias": 11,
+    "golsPro": 42, "golsContra": 49, "amarelos": 95, "vermelhos": 10
+  },
+  {
+    "nome": "Botafogo", "id": "botafogo", "pontos": 43, "jogos": 37, "vitorias": 11,
+    "golsPro": 48, "golsContra": 60, "amarelos": 95, "vermelhos": 7
+  },
+  {
+    "nome": "Internacional", "id": "internacional", "pontos": 41, "jogos": 37, "vitorias": 10,
+    "golsPro": 42, "golsContra": 49, "amarelos": 106, "vermelhos": 10
+  },
+  {
+    "nome": "Grêmio", "id": "gremio", "pontos": 41, "jogos": 37, "vitorias": 10,
+    "golsPro": 41, "golsContra": 50, "amarelos": 96, "vermelhos": 10
+  }
+]
