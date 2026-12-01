@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Taça do Brasileirão Série B</title>
+  <defs>
+    <linearGradient id="prata">
+      <stop stop-color="#667782"/>
+      <stop offset=".38" stop-color="#f4fbff"/>
+      <stop offset=".69" stop-color="#97a8b5"/>
+      <stop offset="1" stop-color="#ecf2f5"/>
+    </linearGradient>
+    <radialGradient id="ouro" cx=".35" cy=".25" r=".8">
+      <stop stop-color="#fff4af"/>
+      <stop offset=".5" stop-color="#eac255"/>
+      <stop offset="1" stop-color="#996215"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#4a5359" stroke-width="1.5" stroke-linejoin="round">
+    <path fill="url(#prata)" d="M9 4Q32 1 55 4L53 13Q45 29 38 50H27Q20 30 11 14ZM19 14Q26 23 32 41Q37 26 46 14Z" fill-rule="evenodd"/>
+    <circle cx="32" cy="33" r="11" fill="url(#ouro)" stroke="#926820"/>
+    <path fill="url(#prata)" d="M13 19Q20 35 30 40Q36 42 46 33L38 51H26Q19 39 13 19Z"/>
+    <path fill="url(#prata)" d="M25 50H39L43 54H21ZM20 54H44L47 61H17Z"/>
+  </g>
+  <path d="m30 28 5 1 2 4-4 4-5-2-1-4Z" fill="#9f7527"/>
+</svg>
